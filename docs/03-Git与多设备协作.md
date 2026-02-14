@@ -20,7 +20,7 @@
 
 1. 打开 PowerShell 或 CMD，进入项目根目录：
    ```bash
-   cd D:\DefenseBackpackRoguelike
+   cd /d D:\DefenseBackpackRoguelike
    ```
 2. 初始化 Git 并做第一次提交（若还没 init）：
    ```bash
