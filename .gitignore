@@ -1,0 +1,50 @@
+# Unity 生成与缓存（不要提交，避免冲突与体积过大）
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# 资源导入缓存
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity Asset Store
+[Aa]sset[Ss]tore[Tt]ools/
+
+# 自动生成
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# 微信小游戏构建输出（若放在项目内，可选忽略）
+# [Ww]echat[Mm]inigame/
+
+# 系统与 IDE
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vs/
+*.rsuser
+
+# 可选：大文件或本地配置
+# *.zip
+# LocalConfig.asset
